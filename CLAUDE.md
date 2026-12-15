@@ -116,16 +116,11 @@ Gmail is eligible only after an error-free real run with at least one newly file
 - CI must never receive Marangatu, Telegram, or Gmail secrets and must never access the live portal.
 - Keep `.env.example`, README, tests, and implementation synchronized when adding configuration.
 
-## Git
-
-- Al terminar y superar las pruebas pertinentes, haz commit local sin pedir permiso, solo de los archivos de la tarea. Push solo con autorización explícita.
-
-
 ## Reglas transversales
 
 - Al terminar y superar las pruebas pertinentes, haz commit local sin pedir permiso, solo de los archivos de la tarea. Push solo con autorización explícita.
 - Puede haber varias sesiones de agentes trabajando a la vez en este repo: comprueba `git status` y que el HEAD es tuyo antes de stagear, commitear o reescribir historia.
-- Aplica siempre KISS: la solución más pequeña y simple que resuelva el caso actual.
+- KISS: la solución más pequeña y simple que resuelva el caso actual.
 
 ## Secretos
 
